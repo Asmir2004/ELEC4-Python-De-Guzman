@@ -14,15 +14,19 @@ grades = []
 def enter_grades():
 
     grades_list = []
-    number = int(input("How many grades do you want to  enter? "))
-
 # I used a While Loop to repeatedly execute statements as long as the condition is true.
 # If the student enter 0 or negative number, the output will be "Please enter at least 1 grade." thats why I use a while loop to prevent the student from entering zero or a negative number of grades and asks for another input.
 # This prevents the student from entering an invalid number of grades.
-    while number <= 0:
-        
+    while True:
+        try:
+            number = int(input("How many grades do you want to  enter? "))
+        except ValueError:
+            print("Please enter a whole number.")
+            continue
+
+        if number > 0:
+            break
         print("Please enter at least 1 grade.")
-        number = int(input("How many grades do you want to calculate?"))
 
 
 # I used a For Loop to repeat a block of code. 
@@ -30,12 +34,17 @@ def enter_grades():
 # range(number) determines how many time the program will askk for a grade.
     for i in range(number):
 
-        grade = float(input("\nEnter grade" + str(i + 1) + ": "))
-
 # I used a while loop to validate the entered grade. If the grade is below 0 or above 100, the program ask the student to enter another grade until a valid grade is provided.
-        while grade < 0 or grade > 100:
+        while True:
+            try:
+                grade = float(input("\nEnter grade" + str(i + 1) + ": "))
+            except ValueError:
+                print("Please enter a number.")
+                continue
+
+            if 0 <= grade <= 100:
+                break
             print("Grade must be between 0 and 100.")
-            grade = float(input("Enter grade" + str(i + 1) + ": "))
 
         grades_list.append(grade)
 
@@ -144,4 +153,4 @@ while True:
 # A global variable is declared outside a function. 
 # In this program, grades is a global variable because it is declared outside the functions. 
 # Local variable are declared inside a function like for example grades_list, number, and highest these are the local variable only accessible inside the function where they are declared.
-# While fixing my code, I noticed that when using VSCodium, even if the code is correct, an IndentationError can still occur. That is why it is important to know which statements should be indented inside or placed outside the while, for, and if statements 
+# While fixing my code, I noticed that when using VSCodium, even if the code is correct, an IndentationError can still occur. That is why it is important to know which statements should be indented inside or placed outside the while, for, and if statements
