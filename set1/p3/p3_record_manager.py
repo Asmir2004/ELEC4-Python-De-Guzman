@@ -97,7 +97,8 @@ def display_students():
 
     else:
 # I used sort() to arrange the student names alphabetically.
-        students.sort()
+# I used key=str.lower so that uppercase and lowercase letters would not affect the sorting order.
+        students.sort(key=str.lower)
 
 # I used len() to display the total number of students. 
         print("Total Students: ", len(students))
