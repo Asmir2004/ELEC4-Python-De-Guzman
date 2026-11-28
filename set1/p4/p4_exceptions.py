@@ -3,7 +3,9 @@
 # ACTIVITY P4 - SAFE MENU PROGRAM
 # DATE: NOV 27, 2026
 
-# I used the show_menu() function to display the program menu. The purpose of using this function is to avoid writing the same code repeatedly. If i need the code I can simply call show_menu() whenever to display the menu again.
+# I used the show_menu() function to display the program menu. 
+# The purpose of using this function is to avoid writing the same code repeatedly. 
+# If i need the code I can simply call show_menu() whenever to display the menu again.
 def show_menu():
     print("\n===== SAFE MENU PROGRAM =====")
     print("1. Division")
@@ -54,6 +56,10 @@ def open_file():
     except FileNotFoundError:
         print("Error! File not found.")
 
+# I used OSError to catches a folder or a blocked file, and I used UnicodeDecodeError catches a file that is not readable text.
+    except (OSError, UnicodeDecodeError):
+        print("Error! Cannot open that file.")
+
 # I used else when the file is successfully opened.
     else:
         print("File opened successfully.")
@@ -92,4 +98,3 @@ main()
 # I learned how ValueError, ZeroDivisionError, and FileNotFoundError work.
 # I learned that ValueError handles invalid inputs, ZeroDivisionError prevents division by zero, and FileNotFoundError handles missing files.
 # In this activity helped me understand how to handle different errors and make my program work properly.
-
