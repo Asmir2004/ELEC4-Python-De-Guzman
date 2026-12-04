@@ -17,6 +17,7 @@ def factorial(n):
 # I created a fibonacci func using recursion
 # This func calculates the fibo num at position n
 # Base cases: When n is 0, it returns 0, when n is 1, it returns 1
+# Recursive call: The func calls itself with n-1 and n-2, then adds the two results
 def fibonacci(n):
     if n == 0:
         return 0
@@ -37,8 +38,8 @@ def sum_numbers(n):
 
 # I created a search func using recursion
 # This func searches for a target value inside a list
-# Base  cases: When ths list is empty, it returns False, when the target is found, it returns True
-# Recursive call: The func calls itself using item[1:] to search the remaining items
+# Base cases: When the list is empty, it returns False, when the target is found, it returns True
+# Recursive call: The func calls itself using items[1:] to search the remaining items
 def search(items, target):
     if len(items) == 0:
         return False
@@ -47,7 +48,7 @@ def search(items, target):
     else:
         return search(items[1:], target)
 
-# I created a display_fibonacci func to display the fibonacci sequence based on the num of terms
+# I created a display_fibonacci func to display the fibonacci sequence based on the num of terms.
 def display_fibonacci(n):
     print("Fibonacci Sequence: ")
 
@@ -113,7 +114,7 @@ def main():
 
         elif choice == "4":
 # I used split() to separate the input into individual list items. 
-            items = input("Enter numbers separated by spaces:").split()
+            items = input("Enter numbers separated by spaces: ").split()
             target = input("Enter the number to search: ")
 
             print("List: ", items)
