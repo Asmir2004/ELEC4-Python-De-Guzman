@@ -1,0 +1,5 @@
+1,Yasmien G. De Guzman,IV-BSIT-B,99.0
+2,Jasmine D. Santos,IV-BSIT-B,97.0
+3,Maribel F. Frianeza,IV-BSIT-B,96.0
+4,Kenji F. Celestino,IV-BSIT-B,95.0
+5,Ian S. Derilo,IV-BSIT-B,94.0
