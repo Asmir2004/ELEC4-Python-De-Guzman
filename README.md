@@ -1,8 +1,8 @@
 **NAME:** YASMIEN GUILLERMO DE GUZMAN
 
-**BLOCK:** IV-BSIT B
+**SECTION:** IV-BSIT-B
 
-**COURSE:** ELEC 4 – PYTHON
+**COURSE:** ELEC 4 – PYTHON PROGRAMMING
 
 # SET-1 ACTIVITIES
 ## P1 - Student Grade Calculator
@@ -91,3 +91,92 @@ Successful File Opening
 **How to Run the Programs**
 python set1/p4/p4_exceptions.py
 
+
+
+# SET-2 ACTIVITIES
+## P5 - Student Information File System
+**Description:** Stores student records in a text file, allowing users to add, search, and update student information while maintaining records even after the program closes.
+
+**Folder Link** 
+[P5 - Student Information File System](set2/p5/)
+
+**Screenshots:** 
+
+
+Records Saved
+![P5 Records Saved](set2/p5/screenshots/P5_Screenshot1_Records_Saved.png)
+
+File Persistence
+![P5 File Persistence](set2/p5/screenshots/P5_Screenshot2_File_Persistence.png)
+
+Search Student
+![P5 Search Student](set2/p5/screenshots/P5_Screenshot3_Search_Student.png)
+
+Update Student
+![P5 Update Student](set2/p5/screenshots/P5_Screenshot4_Update_Student.png)
+
+**How to Run the Programs**
+python set2/p5/p5_file_system.py
+
+
+
+## P6 - Recursion Toolkit
+**Description:** Demonstrates recursion by performing factorial, Fibonacci, sum calculations, and searching for an element in a list using recursive functions. 
+
+**Folder Link**
+[P6 - Recursion Toolkit](set2/p6/)
+
+**Screenshots:** 
+
+
+Factorial
+![P6 Factorial](set2/p6/screenshots/P6_Screenshot1_Factorial.png)
+
+Fibonacci
+![P6 Fibonacci](set2/p6/screenshots/P6_Screenshot2_Fibonacci.png)
+
+Sum
+![P6 Sum](set2/p6/screenshots/P6_Screenshot3_Sum.png)
+
+Search in List
+![P6 Search in List](set2/p6/screenshots/P6_Screenshot4_Search_in_List.png)
+
+Exit
+![P6 Exit](set2/p6/screenshots/P6_Screenshot5_Exit.png)
+
+**How to Run the Programs**
+python set2/p6/p6_recursion.py
+
+
+
+## P7 - Student Management System with Classes
+**Description:** Uses classes and objects to manage student information, including creating student records, displaying details, and updating student information.
+
+**Folder Link**
+[P7 - Student Management System with Classes](set2/p7/)
+
+**Screenshots:** 
+
+Objects and Updates
+![P7 Objects and Updates](set2/p7/screenshots/p7_objects_and_updates.png)
+
+
+**How to Run the Programs**
+python set2/p7/p7_classes.py
+
+
+
+## P8 - Inheritance and Polymorphism
+**Description:** Demonstrates inheritance and polymorphism by using a parent class and child classes that inherit common attributes and override methods to produce different outputs.
+
+**Folder Link**
+[P8 - Inheritance and Polymorphism](set2/p8/)
+
+**Screenshots:**
+
+Program Output
+![P8 Output](set2/p8/screenshots/P8_Screenshot1_Output.png)
+
+
+**How to Run the Programs**
+python set2/p8/p8_inheritance.py
